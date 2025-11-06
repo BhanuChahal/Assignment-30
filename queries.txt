@@ -1,5 +1,4 @@
-# MongoDB Shell / mongosh commands
-# Use your database (replace 'masai' with your DB name if needed)
+
 use masai
 
 # 0) Insert sample data into the 'orders' collection
